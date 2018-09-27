@@ -14,3 +14,11 @@ For this tutorial we will create a metric plugin, but you can reference other do
 - link 2
 
 # Creating The Metric Plugin
+
+You only really need three files to create a metric and integrate it with Web Audit. You will also need to edit a configuration file, but that file already will exist in your codebase. To begin, create a directory with the namespace you want to use. Try to be semantic in creating it. The directory name is only important when adding it to the configuration file; however, it helps to scan and navigate your codebase when files are semantically-named.
+
+# Creating Plugin.php
+
+Web Audit uses a naming convention to find files to include for plugins. The `Plugin.php` file contains information on plugin names, descriptions, and code for handling installation and updates to the plugin. 
+
+
