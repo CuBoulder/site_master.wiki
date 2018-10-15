@@ -40,6 +40,8 @@ The meat and potatoes of your metric will live in this class. You can use your I
 
 While you can create a "pass/fail" metric via the `isPassFail()` method, we will keep that as `false` since we are creating a metric that will include a score.
 
+...how to get the scan for the page? The compiled headless results should live somewhere where all the metrics have access to it.
+
 ## Creating Metric.tpl.php
 
 On the metric overview page, `metrics/`, you have the option of including a description for your metric where you can use PHP to generate markup. Once again, the file has to be named `Mertic.tpl.php` and live in the `www` directory or else your template won't register with the theme layer.
